@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A hands-on learning portal for DevOps students.">
+    <title>DevOps Learning Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="DevOps Learning Portal home">
+        <img class="brand-logo" src="assets/devops-mark.png" alt="DevOps infinity logo">
+        <span class="brand-name">DevOps Learning Portal</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#topics">Topics</a>
+        <a href="#practice">Git</a>
+        <a href="#learning-paths">Labs</a>
+        <a href="#resources">Resources</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">YOUR COHORT, YOUR PLAYGROUND</p>
+          <h1>Build your DevOps<br><span>foundations, hands-on.</span></h1>
+          <p class="hero-copy">Follow practical learning paths in Linux, networking, Git, Docker, CI/CD, Kubernetes, Terraform, AWS, and observability. Learn the tools, practice the commands, and grow one step at a time.</p>
+          <a class="button button-primary" href="#topics">Explore learning paths <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-card" aria-label="The DevOps learning loop">
+          <div class="terminal-top"><span></span><span></span><span></span><small>learning-loop.sh</small></div>
+          <div class="terminal-code">
+            <p><span class="terminal-prompt">$</span> learn</p>
+            <p class="terminal-output">Understand the tools</p>
+            <p><span class="terminal-prompt">$</span> practice</p>
+            <p class="terminal-output">Make it work, break it, fix it</p>
+            <p><span class="terminal-prompt">$</span> collaborate</p>
+            <p class="terminal-output">Share what you learned <span class="cursor">▍</span></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats" aria-label="Portal overview">
+        <div><strong>09</strong><span>Learning paths</span></div>
+        <div><strong>06</strong><span>Practice tasks</span></div>
+        <div><strong id="completed-count">0/6</strong><span>Tasks completed</span></div>
+      </section>
+
+      <section class="section" id="topics">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">THE LEARNING PATH</p>
+            <h2>Explore the learning paths</h2>
+          </div>
+          <p class="section-intro">Choose a topic to jump to beginner lessons, guided commands, and safe practice notes.</p>
+        </div>
+        <div class="topic-grid" id="topic-list"></div>
+      </section>
+
+      <section class="practice-section" id="practice">
+        <div class="section">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">GIT &amp; GITHUB FOUNDATIONS</p>
+              <h2>Your Git practice board</h2>
+            </div>
+            <p class="section-intro">Work through the checklist in order. Open each task for commands, then mark it complete when you have tried it.</p>
+          </div>
+          <div class="progress-wrap">
+            <div class="progress-label"><span>Your progress</span><strong id="progress-label">0 of 6 complete</strong></div>
+            <div class="progress-track" role="progressbar" aria-label="Practice task completion" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0" id="progress-bar">
+              <span id="progress-fill"></span>
+            </div>
+          </div>
+          <aside class="practice-tip">
+            <strong>Before you start</strong>
+            <p>Create a new, empty practice folder and open it in your terminal; don't run <code>git init</code> inside the portal project. Create a <code>README.md</code> file, then run each command one at a time. Replace placeholders in angle brackets, such as <code>&lt;service&gt;</code> or <code>&lt;USERNAME&gt;</code>, with real values before running a command.</p>
+          </aside>
+          <ul class="task-list" id="task-list"></ul>
+        </div>
+      </section>
+
+      <section class="learning-paths-section" id="learning-paths">
+        <div class="section">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">BUILD YOUR TOOLKIT</p>
+              <h2>Hands-on learning paths</h2>
+            </div>
+            <p class="section-intro">Open a lesson to see its commands and what they do. Practice in a local or approved learning environment.</p>
+          </div>
+          <div class="lab-grid" id="lab-list"></div>
+        </div>
+      </section>
+
+      <section class="section resources-section" id="resources">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">KEEP EXPLORING</p>
+            <h2>Helpful resources</h2>
+          </div>
+          <p class="section-intro">Bookmark these trusted guides and come back whenever you need a refresher.</p>
+        </div>
+        <div class="resource-grid" id="resource-list"></div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#" aria-label="DevOps Learning Portal home">
+        <img class="brand-logo" src="assets/devops-mark.png" alt="DevOps infinity logo">
+        <span class="brand-name">DevOps Learning Portal</span>
+      </a>
+      <p>Made for curious minds and collaborative cohorts.</p>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </footer>
+  </body>
+</html>

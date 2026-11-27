@@ -1,0 +1,9 @@
+{
+  "name": "devops-learning-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A beginner-friendly DevOps learning portal for Git and GitHub practice.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

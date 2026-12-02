@@ -3,7 +3,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 
 const host = "127.0.0.1";
-const port = Number(process.env.PORT) || 3004;
+const port = Number(process.env.PORT) || 3005;
 const root = __dirname;
 const contentTypes = {
   ".css": "text/css; charset=utf-8",
